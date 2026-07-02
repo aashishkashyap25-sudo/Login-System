@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Login Signup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box">
+    <div id="signup-box">
+      <h1>Signup</h1>
+      <input type="text" id="name" placeholder="Name">
+      <input type="email" id="signup-email" placeholder="Email">
+      <div class="pass-box">
+        <input type="password" id="signup-password" placeholder="Password">
+        <button type="button" id="show-signup">Show</button>
+      </div>
+      <button class="main-btn" id="signup-btn">Signup</button>
+      <button class="main-btn" id="go-login-btn" type="button">Go To Login</button>
+    </div>
+
+    <div id="login-box" style="display:none;">
+      <h1 style="margin-top:20px;">Login</h1>
+      <input type="email" id="login-email" placeholder="Email">
+      <div class="pass-box">
+        <input type="password" id="login-password" placeholder="Password">
+        <button type="button" id="show-login">Show</button>
+      </div>
+      <button class="main-btn" id="login-btn">Login</button>
+    </div>
+
+    <p id="message"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
